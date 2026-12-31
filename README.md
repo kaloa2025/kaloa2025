@@ -1,3 +1,4 @@
+<p>last updated : 31/12/26</p>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2400&pause=800&color=00F0FF&center=true&vCenter=true&width=1000&lines=AALOK+CHOUDHARI;JUNIOR+SOFTWARE+ENGINEER;CODE+CONTRIBUTE+CONNECT+!;" />
 </p>
